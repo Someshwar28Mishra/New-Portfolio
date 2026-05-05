@@ -1,4 +1,5 @@
-# Someshwar Mishra - Personal Portfolio
+# Someshwar Mishra - Personal Portfolio 
+url: https://portfolio-someshwar.vercel.app/#home
 
 A modern, interactive, and fully responsive personal portfolio website showcasing my skills, experience, and projects as a Software Engineer and AI Enthusiast. 
 
